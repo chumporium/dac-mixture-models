@@ -1,0 +1,332 @@
+{
+ "MixingRule": "Lorentz-Berthelot",
+ "TruncationMethod": "shifted",
+ "TailCorrections": false,
+ "PseudoAtoms": [
+  {
+   "name": "Zn",
+   "framework": true,
+   "print_to_output": false,
+   "element": "Zn",
+   "print_as": "Zn",
+   "mass": 65.38,
+   "charge": 0.6677,
+   "source": "Krishna 2025 Table S3 (Gopalsamy/Maurin)"
+  },
+  {
+   "name": "N1",
+   "framework": true,
+   "print_to_output": false,
+   "element": "N",
+   "print_as": "N",
+   "mass": 14.007,
+   "charge": -0.25823,
+   "source": "Krishna 2025 Table S3 (Gopalsamy/Maurin)"
+  },
+  {
+   "name": "N2",
+   "framework": true,
+   "print_to_output": false,
+   "element": "N",
+   "print_as": "N",
+   "mass": 14.007,
+   "charge": -0.14998,
+   "source": "Krishna 2025 Table S3 (Gopalsamy/Maurin)"
+  },
+  {
+   "name": "O",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -0.51209,
+   "source": "Krishna 2025 Table S3 (Gopalsamy/Maurin)"
+  },
+  {
+   "name": "C1",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": 0.11239,
+   "source": "Krishna 2025 Table S3 (Gopalsamy/Maurin)"
+  },
+  {
+   "name": "H",
+   "framework": true,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "H",
+   "mass": 1.008,
+   "charge": 0.15033,
+   "source": "Krishna 2025 Table S3 (Gopalsamy/Maurin)"
+  },
+  {
+   "name": "C2",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": 0.49748,
+   "source": "Krishna 2025 Table S3 (Gopalsamy/Maurin)"
+  },
+  {
+   "name": "O_co2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": -0.3256,
+   "source": "García-Sánchez 2009"
+  },
+  {
+   "name": "C_co2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.0,
+   "charge": 0.6512,
+   "source": "García-Sánchez 2009"
+  },
+  {
+   "name": "Ow",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": 0.0,
+   "source": "TIP4P-Ew"
+  },
+  {
+   "name": "Hw",
+   "framework": false,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "-",
+   "mass": 1.00794,
+   "charge": 0.52422,
+   "source": "TIP4P-Ew"
+  },
+  {
+   "name": "Mw",
+   "framework": false,
+   "print_to_output": false,
+   "element": "M",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": -1.04844,
+   "source": "TIP4P-Ew"
+  },
+  {
+   "name": "N_n2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "N",
+   "print_as": "N",
+   "mass": 14.00674,
+   "charge": -0.482,
+   "source": "TraPPE"
+  },
+  {
+   "name": "N_com",
+   "framework": false,
+   "print_to_output": false,
+   "element": "N",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": 0.964,
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_o2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": -0.123,
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_com",
+   "framework": false,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": 0.246,
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ar",
+   "framework": false,
+   "print_to_output": true,
+   "element": "A",
+   "print_as": "A",
+   "mass": 39.948,
+   "charge": 0.0,
+   "source": "Ar LJ"
+  }
+ ],
+ "SelfInteractions": [
+  {
+   "name": "Zn",
+   "type": "lennard-jones",
+   "parameters": [
+    27.68,
+    4.045
+   ],
+   "source": "DREIDING (Krishna 2025 Table S3)"
+  },
+  {
+   "name": "N1",
+   "type": "lennard-jones",
+   "parameters": [
+    38.953,
+    3.263
+   ],
+   "source": "DREIDING (Krishna 2025 Table S3)"
+  },
+  {
+   "name": "N2",
+   "type": "lennard-jones",
+   "parameters": [
+    38.953,
+    3.263
+   ],
+   "source": "DREIDING (Krishna 2025 Table S3)"
+  },
+  {
+   "name": "O",
+   "type": "lennard-jones",
+   "parameters": [
+    48.163,
+    3.033
+   ],
+   "source": "DREIDING (Krishna 2025 Table S3)"
+  },
+  {
+   "name": "C1",
+   "type": "lennard-jones",
+   "parameters": [
+    47.861,
+    3.473
+   ],
+   "source": "DREIDING (Krishna 2025 Table S3)"
+  },
+  {
+   "name": "H",
+   "type": "lennard-jones",
+   "parameters": [
+    7.65,
+    2.846
+   ],
+   "source": "DREIDING (Krishna 2025 Table S3)"
+  },
+  {
+   "name": "C2",
+   "type": "lennard-jones",
+   "parameters": [
+    47.861,
+    3.473
+   ],
+   "source": "DREIDING (Krishna 2025 Table S3)"
+  },
+  {
+   "name": "O_co2",
+   "type": "lennard-jones",
+   "parameters": [
+    85.671,
+    3.017
+   ],
+   "source": "García-Sánchez 2009"
+  },
+  {
+   "name": "C_co2",
+   "type": "lennard-jones",
+   "parameters": [
+    29.933,
+    2.745
+   ],
+   "source": "García-Sánchez 2009"
+  },
+  {
+   "name": "Ow",
+   "type": "lennard-jones",
+   "parameters": [
+    81.899,
+    3.16435
+   ],
+   "source": "TIP4P-Ew"
+  },
+  {
+   "name": "Hw",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "Mw",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "N_n2",
+   "type": "lennard-jones",
+   "parameters": [
+    36.0,
+    3.31
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "N_com",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_o2",
+   "type": "lennard-jones",
+   "parameters": [
+    49.1,
+    3.013
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_com",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ar",
+   "type": "lennard-jones",
+   "parameters": [
+    119.8,
+    3.405
+   ],
+   "source": "Ar LJ"
+  }
+ ]
+}

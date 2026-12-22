@@ -1,0 +1,57 @@
+rule,material,model,large,spurious,errors
+median excess error (used),CALF-20,RAST,14,1,15
+worst gas,CALF-20,RAST,14,1,15
+worst gas and region,CALF-20,RAST,14,1,15
+share of large deviations,CALF-20,RAST,14,1,15
+"median, no gas worse than IAST",CALF-20,RAST,14,1,15
+always IAST,CALF-20,IAST,18,12,30
+always RAST,CALF-20,RAST,14,1,15
+best in hindsight,CALF-20,RAST,14,1,15
+median excess error (used),KAUST-7,PINN-IAST,3,1,4
+worst gas,KAUST-7,PINN-IAST,3,1,4
+worst gas and region,KAUST-7,ML-RAST,3,1,4
+share of large deviations,KAUST-7,RAST,3,1,4
+"median, no gas worse than IAST",KAUST-7,PINN-IAST,3,1,4
+always IAST,KAUST-7,IAST,4,0,4
+always RAST,KAUST-7,RAST,3,1,4
+best in hindsight,KAUST-7,IAST,4,0,4
+median excess error (used),KEN-KENVOR,RAST,6,0,6
+worst gas,KEN-KENVOR,RAST,6,0,6
+worst gas and region,KEN-KENVOR,PINN-base,5,0,5
+share of large deviations,KEN-KENVOR,RAST,6,0,6
+"median, no gas worse than IAST",KEN-KENVOR,RAST,6,0,6
+always IAST,KEN-KENVOR,IAST,28,4,32
+always RAST,KEN-KENVOR,RAST,6,0,6
+best in hindsight,KEN-KENVOR,PINN-base,5,0,5
+median excess error (used),MOF-303,PINN-IAST,11,23,34
+worst gas,MOF-303,RAST,12,21,33
+worst gas and region,MOF-303,RAST,12,21,33
+share of large deviations,MOF-303,PINN-IAST,11,23,34
+"median, no gas worse than IAST",MOF-303,PINN-IAST,11,23,34
+always IAST,MOF-303,IAST,12,0,12
+always RAST,MOF-303,RAST,12,21,33
+best in hindsight,MOF-303,IAST,12,0,12
+median excess error (used),Mg-MOF-74,PINN-base,25,15,40
+worst gas,Mg-MOF-74,DS-IAST,24,10,34
+worst gas and region,Mg-MOF-74,DS-IAST,24,10,34
+share of large deviations,Mg-MOF-74,IAST,0,0,0
+"median, no gas worse than IAST",Mg-MOF-74,DS-IAST,24,10,34
+always IAST,Mg-MOF-74,IAST,0,0,0
+always RAST,Mg-MOF-74,RAST,0,10,10
+best in hindsight,Mg-MOF-74,IAST,0,0,0
+median excess error (used),SIFSIX-3-Ni,IAST,9,4,13
+worst gas,SIFSIX-3-Ni,IAST,9,4,13
+worst gas and region,SIFSIX-3-Ni,IAST,9,4,13
+share of large deviations,SIFSIX-3-Ni,IAST,9,4,13
+"median, no gas worse than IAST",SIFSIX-3-Ni,IAST,9,4,13
+always IAST,SIFSIX-3-Ni,IAST,9,4,13
+always RAST,SIFSIX-3-Ni,RAST,9,2,11
+best in hindsight,SIFSIX-3-Ni,RAST,9,2,11
+median excess error (used),UiO-66,IAST,0,0,0
+worst gas,UiO-66,RAST,0,0,0
+worst gas and region,UiO-66,IAST,0,0,0
+share of large deviations,UiO-66,IAST,0,0,0
+"median, no gas worse than IAST",UiO-66,IAST,0,0,0
+always IAST,UiO-66,IAST,0,0,0
+always RAST,UiO-66,RAST,0,0,0
+best in hindsight,UiO-66,IAST,0,0,0

@@ -1,0 +1,780 @@
+{
+ "MixingRule": "Lorentz-Berthelot",
+ "TruncationMethod": "shifted",
+ "TailCorrections": false,
+ "PseudoAtoms": [
+  {
+   "name": "Mg",
+   "framework": true,
+   "print_to_output": false,
+   "element": "Mg",
+   "print_as": "Mg",
+   "mass": 24.305,
+   "charge": 1.56,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Oa",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -0.899,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Ob",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -0.752,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Oc",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -0.903,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Ca",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": 0.9,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Cb",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": -0.314,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Cc",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": 0.456,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Cd",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": -0.234,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "H",
+   "framework": true,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "H",
+   "mass": 1.008,
+   "charge": 0.186,
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "O_co2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": -0.3256,
+   "source": "EPM2"
+  },
+  {
+   "name": "C_co2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.0,
+   "charge": 0.6512,
+   "source": "EPM2"
+  },
+  {
+   "name": "Ow",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": 0.0,
+   "source": "TIP4P-Ew"
+  },
+  {
+   "name": "Hw",
+   "framework": false,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "-",
+   "mass": 1.00794,
+   "charge": 0.52422,
+   "source": "TIP4P-Ew"
+  },
+  {
+   "name": "Mw",
+   "framework": false,
+   "print_to_output": false,
+   "element": "M",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": -1.04844,
+   "source": "TIP4P-Ew"
+  },
+  {
+   "name": "N_n2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "N",
+   "print_as": "N",
+   "mass": 14.00674,
+   "charge": -0.482,
+   "source": "TraPPE"
+  },
+  {
+   "name": "N_com",
+   "framework": false,
+   "print_to_output": false,
+   "element": "N",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": 0.964,
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_o2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": -0.123,
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_com",
+   "framework": false,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": 0.246,
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ar",
+   "framework": false,
+   "print_to_output": true,
+   "element": "A",
+   "print_as": "A",
+   "mass": 39.948,
+   "charge": 0.0,
+   "source": "Ar LJ"
+  }
+ ],
+ "SelfInteractions": [
+  {
+   "name": "Mg",
+   "type": "lennard-jones",
+   "parameters": [
+    55.85,
+    2.69
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Oa",
+   "type": "lennard-jones",
+   "parameters": [
+    30.19,
+    3.12
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Ob",
+   "type": "lennard-jones",
+   "parameters": [
+    30.19,
+    3.12
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Oc",
+   "type": "lennard-jones",
+   "parameters": [
+    30.19,
+    3.12
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Ca",
+   "type": "lennard-jones",
+   "parameters": [
+    52.84,
+    3.43
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Cb",
+   "type": "lennard-jones",
+   "parameters": [
+    52.84,
+    3.43
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Cc",
+   "type": "lennard-jones",
+   "parameters": [
+    52.84,
+    3.43
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "Cd",
+   "type": "lennard-jones",
+   "parameters": [
+    52.84,
+    3.43
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "H",
+   "type": "lennard-jones",
+   "parameters": [
+    22.14,
+    2.57
+   ],
+   "source": "Lin 2014 SI Table S1, S3 (UFF)"
+  },
+  {
+   "name": "O_co2",
+   "type": "lennard-jones",
+   "parameters": [
+    80.507,
+    3.033
+   ],
+   "source": "EPM2"
+  },
+  {
+   "name": "C_co2",
+   "type": "lennard-jones",
+   "parameters": [
+    28.129,
+    2.757
+   ],
+   "source": "EPM2"
+  },
+  {
+   "name": "Ow",
+   "type": "lennard-jones",
+   "parameters": [
+    81.9,
+    3.164
+   ],
+   "source": "TIP4P-Ew"
+  },
+  {
+   "name": "Hw",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "Mw",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "N_n2",
+   "type": "lennard-jones",
+   "parameters": [
+    36.0,
+    3.31
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "N_com",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_o2",
+   "type": "lennard-jones",
+   "parameters": [
+    49.1,
+    3.013
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_com",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ar",
+   "type": "lennard-jones",
+   "parameters": [
+    119.8,
+    3.405
+   ],
+   "source": "Ar LJ"
+  }
+ ],
+ "BinaryInteractions": [
+  {
+   "names": [
+    "O_co2",
+    "Mg"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    521.2861982772256,
+    2.283535540528472
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "O_co2",
+    "Oa"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    26.63802836840445,
+    3.3212797326368544
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "O_co2",
+    "Ob"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    28.95974258066302,
+    3.2419177539430715
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "O_co2",
+    "Oc"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    23.64730753480127,
+    3.360465519324347
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "O_co2",
+    "Ca"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    79.11756542522083,
+    2.9227904626310384
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "O_co2",
+    "Cb"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    35.10100097937966,
+    3.347638399169402
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "O_co2",
+    "Cc"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    74.03920602410746,
+    2.9664788473280375
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "O_co2",
+    "Cd"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    25.80463413498235,
+    3.450126652526221
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Ow",
+    "Mg"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    75.48484760728834,
+    2.7838411392665448
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Ow",
+    "Ob"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    50.01491308511916,
+    3.0932770804732104
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Ow",
+    "Oc"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    18.392057546060116,
+    3.5631592661212204
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Ow",
+    "Ca"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    53.13330485007372,
+    3.123223267237485
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Ow",
+    "Cb"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    51.625459952398614,
+    3.302399777478076
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Ow",
+    "Cc"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    216.96579177584618,
+    2.6954507023993175
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Ow",
+    "Cd"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    36.926928045649696,
+    3.18787786734616
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Hw",
+    "Oa"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    29.274986978554065,
+    2.36246604933656
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Hw",
+    "Ob"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    29.274986978554065,
+    2.36246604933656
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Hw",
+    "Oc"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    29.274986978554065,
+    2.36246604933656
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Hw",
+    "Ca"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    22.89027765779388,
+    2.548410608657732
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Hw",
+    "Cb"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    22.89027765779388,
+    2.548410608657732
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Hw",
+    "Cc"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    22.89027765779388,
+    2.548410608657732
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "Hw",
+    "Cd"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    22.89027765779388,
+    2.548410608657732
+   ],
+   "source": "Lin 2014, Buckingham refitted to LJ"
+  },
+  {
+   "names": [
+    "O_co2",
+    "H"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    56.9,
+    2.343
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "Mg"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    190.6212,
+    2.816
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "Oa"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    69.958,
+    2.794
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "Ob"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    69.958,
+    2.794
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "Oc"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    69.958,
+    2.794
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "Ca"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    87.738,
+    2.904
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "Cb"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    87.738,
+    2.904
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "Cc"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    87.738,
+    2.904
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "Cd"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    87.738,
+    2.904
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "C_co2",
+    "H"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    68.317,
+    2.453
+   ],
+   "source": "Lin 2014 Table S7 (model 4)"
+  },
+  {
+   "names": [
+    "Hw",
+    "Mg"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    35.16417210741638,
+    2.63
+   ],
+   "source": "Lin 2014 Table S9: UFF H(H2O) with Lorentz-Berthelot"
+  },
+  {
+   "names": [
+    "Hw",
+    "H"
+   ],
+   "type": "lennard-jones",
+   "parameters": [
+    22.14,
+    2.57
+   ],
+   "source": "Lin 2014 Table S9: UFF H(H2O) with Lorentz-Berthelot"
+  }
+ ]
+}

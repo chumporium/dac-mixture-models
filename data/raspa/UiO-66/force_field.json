@@ -1,0 +1,370 @@
+{
+ "MixingRule": "Lorentz-Berthelot",
+ "TruncationMethod": "shifted",
+ "TailCorrections": false,
+ "PseudoAtoms": [
+  {
+   "name": "T0",
+   "framework": true,
+   "print_to_output": false,
+   "element": "Zr",
+   "print_as": "Zr",
+   "mass": 91.224,
+   "charge": 2.3696,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "T1",
+   "framework": true,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "H",
+   "mass": 1.008,
+   "charge": 0.1162,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "T2",
+   "framework": true,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "H",
+   "mass": 1.008,
+   "charge": 0.4261,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "T3",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": -0.0993,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "T4",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": 0.6383,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "T5",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": -0.0292,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "T6",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -0.6145,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "T7",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -1.0704,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "T8",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -1.1522,
+   "source": "charges from the CIF"
+  },
+  {
+   "name": "O_co2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": -0.35,
+   "source": "TraPPE"
+  },
+  {
+   "name": "C_co2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.0,
+   "charge": 0.7,
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ow",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": 0.0,
+   "source": "TIP4P"
+  },
+  {
+   "name": "Hw",
+   "framework": false,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "-",
+   "mass": 1.00794,
+   "charge": 0.52,
+   "source": "TIP4P"
+  },
+  {
+   "name": "Mw",
+   "framework": false,
+   "print_to_output": false,
+   "element": "M",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": -1.04,
+   "source": "TIP4P"
+  },
+  {
+   "name": "N_n2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "N",
+   "print_as": "N",
+   "mass": 14.00674,
+   "charge": -0.482,
+   "source": "TraPPE"
+  },
+  {
+   "name": "N_com",
+   "framework": false,
+   "print_to_output": false,
+   "element": "N",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": 0.964,
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_o2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": -0.123,
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_com",
+   "framework": false,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": 0.246,
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ar",
+   "framework": false,
+   "print_to_output": true,
+   "element": "A",
+   "print_as": "A",
+   "mass": 39.948,
+   "charge": 0.0,
+   "source": "Ar LJ"
+  }
+ ],
+ "SelfInteractions": [
+  {
+   "name": "T0",
+   "type": "lennard-jones",
+   "parameters": [
+    34.722,
+    2.783
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "T1",
+   "type": "lennard-jones",
+   "parameters": [
+    22.142,
+    2.571
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "T2",
+   "type": "lennard-jones",
+   "parameters": [
+    22.142,
+    2.571
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "T3",
+   "type": "lennard-jones",
+   "parameters": [
+    52.838,
+    3.431
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "T4",
+   "type": "lennard-jones",
+   "parameters": [
+    52.838,
+    3.431
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "T5",
+   "type": "lennard-jones",
+   "parameters": [
+    52.838,
+    3.431
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "T6",
+   "type": "lennard-jones",
+   "parameters": [
+    30.193,
+    3.118
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "T7",
+   "type": "lennard-jones",
+   "parameters": [
+    30.193,
+    3.118
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "T8",
+   "type": "lennard-jones",
+   "parameters": [
+    30.193,
+    3.118
+   ],
+   "source": "UFF"
+  },
+  {
+   "name": "O_co2",
+   "type": "lennard-jones",
+   "parameters": [
+    79.0,
+    3.05
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "C_co2",
+   "type": "lennard-jones",
+   "parameters": [
+    27.0,
+    2.8
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ow",
+   "type": "lennard-jones",
+   "parameters": [
+    78.0,
+    3.15365
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "Hw",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "Mw",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "N_n2",
+   "type": "lennard-jones",
+   "parameters": [
+    36.0,
+    3.31
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "N_com",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_o2",
+   "type": "lennard-jones",
+   "parameters": [
+    49.1,
+    3.013
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_com",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ar",
+   "type": "lennard-jones",
+   "parameters": [
+    119.8,
+    3.405
+   ],
+   "source": "Ar LJ"
+  }
+ ]
+}

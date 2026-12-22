@@ -1,0 +1,427 @@
+{
+ "MixingRule": "Lorentz-Berthelot",
+ "TruncationMethod": "shifted",
+ "TailCorrections": false,
+ "PseudoAtoms": [
+  {
+   "name": "Al",
+   "framework": true,
+   "print_to_output": false,
+   "element": "Al",
+   "print_as": "Al",
+   "mass": 26.982,
+   "charge": 1.64,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "O1",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -0.98,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "H1",
+   "framework": true,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "H",
+   "mass": 1.008,
+   "charge": 0.43,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "O2",
+   "framework": true,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.999,
+   "charge": -0.57,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "C2",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": 0.704,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "C3",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": 0.081,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "N1",
+   "framework": true,
+   "print_to_output": false,
+   "element": "N",
+   "print_as": "N",
+   "mass": 14.007,
+   "charge": -0.302,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "N2",
+   "framework": true,
+   "print_to_output": false,
+   "element": "N",
+   "print_as": "N",
+   "mass": 14.007,
+   "charge": -0.324,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "C4",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": 0.06,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "C5",
+   "framework": true,
+   "print_to_output": false,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.011,
+   "charge": -0.17,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "H2",
+   "framework": true,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "H",
+   "mass": 1.008,
+   "charge": 0.32,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "H3",
+   "framework": true,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "H",
+   "mass": 1.008,
+   "charge": 0.117,
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "O_co2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": -0.35,
+   "source": "TraPPE"
+  },
+  {
+   "name": "C_co2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "C",
+   "print_as": "C",
+   "mass": 12.0,
+   "charge": 0.7,
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ow",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": 0.0,
+   "source": "TIP4P"
+  },
+  {
+   "name": "Hw",
+   "framework": false,
+   "print_to_output": false,
+   "element": "H",
+   "print_as": "-",
+   "mass": 1.00794,
+   "charge": 0.52,
+   "source": "TIP4P"
+  },
+  {
+   "name": "Mw",
+   "framework": false,
+   "print_to_output": false,
+   "element": "M",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": -1.04,
+   "source": "TIP4P"
+  },
+  {
+   "name": "N_n2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "N",
+   "print_as": "N",
+   "mass": 14.00674,
+   "charge": -0.482,
+   "source": "TraPPE"
+  },
+  {
+   "name": "N_com",
+   "framework": false,
+   "print_to_output": false,
+   "element": "N",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": 0.964,
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_o2",
+   "framework": false,
+   "print_to_output": true,
+   "element": "O",
+   "print_as": "O",
+   "mass": 15.9994,
+   "charge": -0.123,
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_com",
+   "framework": false,
+   "print_to_output": false,
+   "element": "O",
+   "print_as": "-",
+   "mass": 0.0,
+   "charge": 0.246,
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ar",
+   "framework": false,
+   "print_to_output": true,
+   "element": "A",
+   "print_as": "A",
+   "mass": 39.948,
+   "charge": 0.0,
+   "source": "Ar LJ"
+  }
+ ],
+ "SelfInteractions": [
+  {
+   "name": "Al",
+   "type": "lennard-jones",
+   "parameters": [
+    254.0,
+    4.0
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "O1",
+   "type": "lennard-jones",
+   "parameters": [
+    30.19,
+    3.118
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "H1",
+   "type": "lennard-jones",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "O2",
+   "type": "lennard-jones",
+   "parameters": [
+    79.0,
+    3.05
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "C2",
+   "type": "lennard-jones",
+   "parameters": [
+    41.0,
+    3.9
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "C3",
+   "type": "lennard-jones",
+   "parameters": [
+    30.7,
+    3.6
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "N1",
+   "type": "lennard-jones",
+   "parameters": [
+    141.0,
+    3.4
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "N2",
+   "type": "lennard-jones",
+   "parameters": [
+    57.0,
+    3.2
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "C4",
+   "type": "lennard-jones",
+   "parameters": [
+    30.7,
+    3.6
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "C5",
+   "type": "lennard-jones",
+   "parameters": [
+    30.7,
+    3.6
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "H2",
+   "type": "lennard-jones",
+   "parameters": [
+    12.0,
+    0.5
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "H3",
+   "type": "lennard-jones",
+   "parameters": [
+    25.45,
+    2.36
+   ],
+   "source": "Chheda 2023 SI Table S3 (FF3, E4D4)"
+  },
+  {
+   "name": "O_co2",
+   "type": "lennard-jones",
+   "parameters": [
+    79.0,
+    3.05
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "C_co2",
+   "type": "lennard-jones",
+   "parameters": [
+    27.0,
+    2.8
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ow",
+   "type": "lennard-jones",
+   "parameters": [
+    78.0,
+    3.15365
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "Hw",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "Mw",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TIP4P"
+  },
+  {
+   "name": "N_n2",
+   "type": "lennard-jones",
+   "parameters": [
+    36.0,
+    3.31
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "N_com",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_o2",
+   "type": "lennard-jones",
+   "parameters": [
+    49.1,
+    3.013
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "O_com",
+   "type": "none",
+   "parameters": [
+    0.0,
+    1.0
+   ],
+   "source": "TraPPE"
+  },
+  {
+   "name": "Ar",
+   "type": "lennard-jones",
+   "parameters": [
+    119.8,
+    3.405
+   ],
+   "source": "Ar LJ"
+  }
+ ]
+}

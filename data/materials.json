@@ -1,0 +1,30 @@
+{
+ "CALF-20": {
+  "density": 1598.881395756925,
+  "detection_limit": 0.1043602549395795
+ },
+ "KAUST-7": {
+  "density": 1811.8010967593177,
+  "detection_limit": 0.0657045419184464
+ },
+ "KEN-KENVOR": {
+  "density": 1603.9777930991409,
+  "detection_limit": 0.0543305820326592
+ },
+ "MOF-303": {
+  "density": 1058.9477678417625,
+  "detection_limit": 0.1051816697800439
+ },
+ "Mg-MOF-74": {
+  "density": 878.5867595727584,
+  "detection_limit": 0.1716740555180159
+ },
+ "SIFSIX-3-Ni": {
+  "density": 1572.1863306101968,
+  "detection_limit": 0.0865778078222009
+ },
+ "UiO-66": {
+  "density": 1215.223974248791,
+  "detection_limit": 0.0375586515903236
+ }
+}
