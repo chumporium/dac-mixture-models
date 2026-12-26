@@ -1,6 +1,6 @@
 # Five-component adsorption models for humid direct air capture
 
-Code and data for *Gas omission and mixture model errors in humid direct air capture: a five-component study across seven metal–organic frameworks* (E. Munandar, T. Tokumasu, Deendarlianto and N. Nasruddin).
+Code and data for *Gas omission and mixture model errors in humid direct air capture* (E. Munandar, T. Tokumasu, Deendarlianto and N. Nasruddin).
 
 The repository contains mixture adsorption models for CO2, H2O, N2, O2 and Ar in CALF-20, KAUST-7, KEN-KENVOR, MOF-303, Mg-MOF-74, SIFSIX-3-Ni and UiO-66, an equilibrium temperature–vacuum swing cycle, and the GCMC loadings used to fit and test the models.
 
